@@ -1,0 +1,93 @@
+@mixin scrollbar{
+  $scrollbar-thumb-background-color:#c1c1c1;
+  $scrollbar-track-background-color:#f1f1f1;
+
+  ::-webkit-scrollbar {
+    z-index: 10;
+    width: 20px;
+    background-color: $scrollbar-track-background-color;
+
+    &:horizontal {
+      height: 20px;  
+    }
+    &-button:horizontal {  
+      &:start {
+        &:decrement {
+          display: block;
+          background: url("~@/assets/ico-scroll-left.png") no-repeat center;
+        }
+      }
+      &:end {
+        &:increment {
+          display: block;
+          background: url("~@/assets/ico-scroll-right.png") no-repeat center;
+        }
+      }
+    }
+    &-button:vertical {
+      &:start {
+        &:decrement {
+          display: block;
+          background: url("~@/assets/ico-scroll-up.png") no-repeat center;
+        }
+      }
+      &:end {
+        &:increment {
+          display: block;
+          background: url("~@/assets/ico-scroll-down.png") no-repeat center;
+        }
+      }
+    }
+    &-button:single-button:horizontal {
+      width: 20px;
+      display: block;
+      &:hover {
+        background-color: #ddd;
+      }
+    }
+    &-button:single-button:vertical {
+      height: 20px;
+      display: block;
+      &:hover {
+        background-color: #ddd;
+      }
+    }
+    &-thumb {  
+      width: 20px;
+      background-color: $scrollbar-thumb-background-color;
+    }
+
+    &-track { 
+      background-color: $scrollbar-track-background-color;
+      &-piece {  
+        background-color: $scrollbar-track-background-color;
+      }
+    }
+
+    &-corner { 
+      background-color: $scrollbar-track-background-color;
+    }
+  }
+}
+
+@mixin text-overflow($width: 100%, $display: block) {
+  width: $width;
+  display: $display;
+  white-space: nowrap;
+  -ms-text-overflow: ellipsis;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+@mixin text-lines-overflow($width: 100%, $lines: 2) {
+  width: $width;
+  display: -webkit-box;
+  word-break: normal;
+  word-wrap: break-word;
+  -ms-text-overflow: ellipsis;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  line-clamp: 2;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}

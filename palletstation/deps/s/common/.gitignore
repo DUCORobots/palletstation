@@ -1,0 +1,8 @@
+
+build-Release/
+
+*.user
+
+build-Debug/
+
+3rdparty/

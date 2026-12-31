@@ -1,0 +1,1 @@
+{"config":{"description":"","uuid":"524ceca7-3dca-4d71-9f31-216490d69449","type":"InitConfig","value":{"station":"PalletStation.json","liftingColumn":1,"safetySensor":1,"clearPalletSignal":0,"gripper":0,"speedOpt":false,"stackAlternate":true,"tips":false,"doubleLine":true,"rzOffset":0.0,"baseHeight":1050}}}

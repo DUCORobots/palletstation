@@ -1,0 +1,16 @@
+{
+    "binary_name": "palletstation",
+    "update": true,
+    "update_requires_restart": true,
+    "crash_recovery": false,
+    "auto_start": true,
+    "version_path": "/DMPallectFileSystem/.info",
+    "enable": true,
+    "author": "中科新松有限公司",
+    "description": "__MSG_description",
+    "host": "http://127.0.0.1:7400",
+    "service_type": "plugin",
+    "version": "V2.1.6",
+    "title": "__MSG_title",
+    "logs_dir":"DMPallectFileSystem/logs"
+}

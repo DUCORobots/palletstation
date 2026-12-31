@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <g id="组_1617" data-name="组 1617" transform="translate(-512 -65)">
+    <rect id="矩形_54" data-name="矩形 54" width="40" height="40" transform="translate(512 65)" fill="#fff" opacity="0.62"/>
+    <g id="组_1750" data-name="组 1750" transform="translate(1 1)">
+      <g id="矩形_10929" data-name="矩形 10929" transform="translate(520.603 81)" fill="none" stroke="#0c0b22" stroke-width="3">
+        <rect width="16" height="16" rx="2" stroke="none"/>
+        <rect x="1.5" y="1.5" width="13" height="13" rx="0.5" fill="none"/>
+      </g>
+      <rect id="矩形_10877" data-name="矩形 10877" width="6.5" height="3" rx="1.5" transform="translate(530.926 80.551) rotate(-135)" fill="#0c0b22"/>
+      <rect id="矩形_10893" data-name="矩形 10893" width="6.5" height="3" rx="1.5" transform="translate(526.33 76.137) rotate(-45)" fill="#0c0b22"/>
+      <path id="路径_568" data-name="路径 568" d="M530.556,76.176s11.5-2.506,9.477,10.169" fill="none" stroke="#0c0b22" stroke-linecap="round" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

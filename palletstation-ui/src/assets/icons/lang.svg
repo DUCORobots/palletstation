@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+  <g id="语言" transform="translate(-69.082 -115.408)">
+    <rect id="矩形_11692" data-name="矩形 11692" width="20" height="20" transform="translate(69.082 115.408)" opacity="0"/>
+    <g id="椭圆_6608" data-name="椭圆 6608" transform="translate(71.571 117.897)" fill="none" stroke="#0c0b22" stroke-width="1">
+      <circle cx="7.511" cy="7.511" r="7.511" stroke="none"/>
+      <circle cx="7.511" cy="7.511" r="7.011" fill="none"/>
+    </g>
+    <g id="椭圆_6609" data-name="椭圆 6609" transform="translate(76.082 118.408)" fill="none" stroke="#0c0b22" stroke-width="1">
+      <ellipse cx="3" cy="7" rx="3" ry="7" stroke="none"/>
+      <ellipse cx="3" cy="7" rx="2.5" ry="6.5" fill="none"/>
+    </g>
+    <path id="路径_1810" data-name="路径 1810" d="M0,0A20.462,20.462,0,0,0,7.385,1.771,17.085,17.085,0,0,0,14.343,0" transform="translate(71.911 124.918)" fill="none" stroke="#0c0b22" stroke-width="1"/>
+  </g>
+</svg>

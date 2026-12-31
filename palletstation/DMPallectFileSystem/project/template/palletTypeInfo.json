@@ -1,0 +1,119 @@
+{
+    "palletTypeInfo": {
+        "description": "",
+        "uuid": "f5579106-fea1-4947-b38e-5d0f0e7c5675",
+        "type": "PropertyMap",
+        "value": {
+            "gapA": {
+                "description": "",
+                "uuid": "10e67f0f-dcc1-4ac8-90ae-8359ffe94e47",
+                "type": "Int",
+                "value": 0
+            },
+            "beginStack": {
+                "description": "",
+                "uuid": "c3f24f0e-a5b2-4968-9ce2-b4c7139bbff1",
+                "type": "Int",
+                "value": 1
+            },
+            "d1value": {
+                "description": "",
+                "uuid": "5bd69c20-f55c-457d-bb5d-b503c935ad0e",
+                "type": "Int",
+                "value": 1200
+            },
+            "gapB": {
+                "description": "",
+                "uuid": "f85e0c3b-fb9a-4ea4-8b37-42919c89d549",
+                "type": "Int",
+                "value": 0
+            },
+            "d2value": {
+                "description": "",
+                "uuid": "b1e4fd97-b0f3-4716-b49d-a19fd09908b7",
+                "type": "Int",
+                "value": 1000
+            },
+            "layerTypes": {
+                "description": "",
+                "uuid": "bafb3595-e2fa-49c0-a450-449786da7b57",
+                "type": "IntList",
+                "value": [
+                    1
+                ]
+            },
+            "boxListA": {
+                "description": "",
+                "uuid": "36242991-1f85-4eaf-a737-92745780b581",
+                "type": "BoxInfoList",
+                "value": []
+            },
+            "boxListB": {
+                "description": "",
+                "uuid": "1627ce4b-c679-4cfa-999b-cfed03f1c21d",
+                "type": "BoxInfoList",
+                "value": []
+            },
+            "pallectAUpDis": {
+                "description": "",
+                "uuid": "328f910b-3bfb-4f10-b258-36eeefb67ec5",
+                "type": "Int",
+                "value": 0
+            },
+            "pallectALeftDis": {
+                "description": "",
+                "uuid": "6df1d91b-b84b-41e8-ab7d-652090f7db25",
+                "type": "Int",
+                "value": 0
+            },
+            "pallectADownDis": {
+                "description": "",
+                "uuid": "719ba3c5-c24e-40a7-84dc-5ebc2dfac61d",
+                "type": "Int",
+                "value": 0
+            },
+            "pallectARightDis": {
+                "description": "",
+                "uuid": "05329bc2-5514-4f3a-8e76-272d5a1d68e8",
+                "type": "Int",
+                "value": 0
+            },
+            "pallectBUpDis": {
+                "description": "",
+                "uuid": "e2df3d80-f53d-4d4b-843d-2cc75c4d0e66",
+                "type": "Int",
+                "value": 0
+            },
+            "pallectBLeftDis": {
+                "description": "",
+                "uuid": "2e827017-33a5-4a29-9337-1b40740373b5",
+                "type": "Int",
+                "value": 0
+            },
+            "pallectBDownDis": {
+                "description": "",
+                "uuid": "6f3bae3b-4f8b-4d33-9329-a7ad9e073259",
+                "type": "Int",
+                "value": 0
+            },
+            "pallectBRightDis": {
+                "description": "",
+                "uuid": "2a51409e-78d7-461b-bb36-1e41f4b61ad7",
+                "type": "Int",
+                "value": 0
+            },
+            "layerTolerance": {
+                "description": "",
+                "uuid": "1ba8f317-03b9-4ce0-924e-f5bdd8cacb25",
+                "type": "Int",
+                "value": 0
+            },
+            "layerNumber": {
+                "description": "",
+                "uuid": "59957de5-5f4f-4994-83b3-78885250cee1",
+                "type": "Int",
+                "value": 0
+            }
+        }
+    }
+}

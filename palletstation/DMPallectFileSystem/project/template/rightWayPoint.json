@@ -1,0 +1,45 @@
+{
+    "rightWayPoint": {
+        "description": "",
+        "uuid": "57edd29e-2c75-4118-87a6-95efb3a1802a",
+        "type": "WayPointInfo",
+        "value": {
+            "wayPoint_tcp1_base": [
+                -352.08678245544436,
+                -692.4248933792114,
+                293.60276460647585,
+                -179.99997768819967,
+                0.00001798608903743959,
+                -179.99997768819967
+            ],
+            "wayPoint_tcp1_world": [
+                -352.08654870610078,
+                -692.4266900614047,
+                308.6027622223119,
+                -179.9999776881997,
+                0.000017986089037439593,
+                -179.9999776881997
+            ],
+            "wayPoint_joints1": [
+                -129.54099896824665,
+                2.190967164502357,
+                129.3198237825433,
+                -41.51079569964348,
+                -89.99997518372149,
+                -39.54102036943058
+            ],
+            "wayPoint_tcp2_base": [],
+            "wayPoint_tcp2_world": [],
+            "wayPoint_joints2": [],
+            "wayPoint_tcp3_base": [],
+            "wayPoint_tcp3_world": [],
+            "wayPoint_joints3": [],
+            "wayPoint_tcp1_enable": true,
+            "wayPoint_tcp1_lift": true,
+            "wayPoint_tcp2_enable": false,
+            "wayPoint_tcp2_lift": false,
+            "wayPoint_tcp3_enable": false,
+            "wayPoint_tcp3_lift": false
+        }
+    }
+}

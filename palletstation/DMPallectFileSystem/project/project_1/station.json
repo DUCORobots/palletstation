@@ -1,0 +1,119 @@
+{
+    "userStation": {
+        "description": "",
+        "uuid": "f73eca43-845b-4769-bc15-106b4db358dd",
+        "type": "UserStationInfo",
+        "value": {
+            "lWobjOffset": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "rWobjOffset": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "leftPalletSize": [
+                [
+                    1200,
+                    1200
+                ],
+                [
+                    1100,
+                    1100
+                ],
+                [
+                    1000,
+                    1000
+                ],
+                [
+                    1200,
+                    1000
+                ]
+            ],
+            "rightPalletSize": [
+                [
+                    1200,
+                    1200
+                ],
+                [
+                    1100,
+                    1100
+                ],
+                [
+                    1000,
+                    1000
+                ],
+                [
+                    1200,
+                    1000
+                ]
+            ],
+            "suckerEnable": [
+                true,
+                false,
+                false,
+                false
+            ],
+            "startTCP": [
+                169.3,
+                -922.5,
+                831.5,
+                -180.0,
+                0,
+                -180.0
+            ],
+            "startJoint": [
+                -90.0,
+                0.0,
+                90.0,
+                0.0,
+                -90.0,
+                0.0
+            ],
+            "leftPickWaitTCP": [],
+            "leftPickWaitJoint": [],
+            "rightPickWaitTCP": [],
+            "rightPickWaitJoint": [],
+            "leftPickTCP": [],
+            "leftPickJoint": [],
+            "rightPickTCP": [],
+            "rightPickJoint": [],
+            "leftBoxConfig": {
+                "l1": 0,
+                "l2": 0,
+                "h": 0,
+                "w": 0.0,
+                "tag": false,
+                "dir": 1
+            },
+            "rightBoxConfig": {
+                "l1": 0,
+                "l2": 0,
+                "h": 0,
+                "w": 0.0,
+                "tag": false,
+                "dir": 1
+            },
+            "scaleOutRatio": 0.1,
+            "zOffset": 80.0,
+            "putHeightRatio": 0.3,
+            "eaxisHeight": 500,
+            "leftPalletIndex": 1,
+            "rightPalletIndex": 1,
+            "pickWaitTime": 5000,
+            "releaseDelayTime": 300,
+            "rightPickUpHeight": 300,
+            "leftPickUpHeight": 300,
+            "enableColumn": true,
+            "sameProduct": false
+        }
+    }
+}

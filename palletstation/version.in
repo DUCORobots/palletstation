@@ -1,0 +1,6 @@
+#pragma once
+
+#include <string>
+
+const std::string git_hash = "@GIT_HASH@";
+const std::string build_time = "@BUILD_TIME@";

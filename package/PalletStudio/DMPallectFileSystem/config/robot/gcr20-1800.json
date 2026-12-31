@@ -1,0 +1,18 @@
+{
+    "robot": {
+        "description": "",
+        "uuid": "da0be0c6-be23-4ced-94ed-266868e27c14",
+        "type": "RobotInfo",
+        "value": {
+            "vMoveJ": 800,
+            "aMoveJ": 800,
+            "vMoveL": 1600,
+            "aMoveL": 1800,
+            "rad": 500,
+            "minRad": 500,
+            "maxRad": 500,
+            "maxHeight":1200
+        }
+    }
+}
+

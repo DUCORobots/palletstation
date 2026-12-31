@@ -1,0 +1,15 @@
+{
+    "liftingColumn": {
+        "description": "",
+        "uuid": "da0be0c6-be23-4ced-94ed-266868e27c14",
+        "type": "LiftingColumnInfo",
+        "value": {
+            "columnName": "eaxis_1",
+            "columnSchemeName": "pallet_eaxis",
+            "columnMaxHeight": 600,
+            "columnMinHeight": 15,
+            "columnSpeed": 200,
+            "columnAcc":200
+        }
+    }
+}

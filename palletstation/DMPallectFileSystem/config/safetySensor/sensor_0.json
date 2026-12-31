@@ -1,0 +1,16 @@
+{
+    "safetySensor": {
+        "description": "",
+        "uuid": "da0be0c6-be23-4ced-94ed-266868e27c14",
+        "type": "SensorInfo",
+        "value": {
+            "num":0,
+            "inSafety": [
+                3,4
+            ],
+            "outEnable": [
+                13,14
+            ]
+        }
+    }
+}

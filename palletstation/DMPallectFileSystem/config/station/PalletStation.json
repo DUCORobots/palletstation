@@ -1,0 +1,46 @@
+{
+    "station": {
+        "description": "",
+        "uuid": "da0be0c6-be23-4ced-94ed-266868e27c14",
+        "type": "StationInfo",
+        "value": {
+            "lWobj": [
+                360.0,
+                -600.0,
+                -950.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "rWobj": [
+                -360.0,
+                -600.0,
+                -950.0,
+                0.0,
+                0.0,
+                90.0
+            ],
+            "inContinue": 1,
+            "inPause": 3,
+            "inStop": 2,
+            "inLeftStart": 4,
+            "inRightStart": 5,
+            "inPick": 6,
+            "inPalletArrive_l": 7,
+            "inPalletArrive_r": 8,
+	    "inPickRight": 9,
+            "inPalletClear_l": 13,
+            "inPalletClear_r": 14,
+            "outLightRed1": 1,
+            "outLightGreen1": 2,
+            "outLightYellow1": 3,
+            "outBuzzer1": 4,
+            "outLightRed2": 5,
+            "outLightGreen2": 6,
+            "outLightYellow2": 7,
+            "outBuzzer2": 8,
+            "outPalletFull_l": 9,
+            "outPalletFull_r": 10
+        }
+    }
+}

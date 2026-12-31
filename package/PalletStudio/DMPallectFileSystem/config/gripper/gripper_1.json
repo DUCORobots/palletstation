@@ -1,0 +1,59 @@
+{
+    "gripper": {
+        "description": "",
+        "uuid": "105369da-0f2c-4250-8805-bdb8d9ecb89e",
+        "type": "SensorInfo",
+        "value": {
+            "tcpOffset": [
+                0.0,
+                0.0,
+                180.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "payLoad": [
+                6.0,
+                0.0,
+                0.0,
+                120.0
+            ],
+            "outSucker": [
+                15,
+                11,
+                12
+            ],
+            "inSuckerCheck": [
+                10,
+                11,
+                12
+            ],
+            "outAir": 16,
+            "xRange": [
+                50,
+                100,
+                200,
+                300
+            ],
+            "yRange": [
+                50,
+                100,
+                200,
+                300
+            ],
+            "autoCalGripperPart": false,
+            "inputSignal": [
+                true,
+                false,
+                false,
+                false
+            ],
+            "outputSignal": [
+                true,
+                false,
+                false,
+                false
+            ]
+        }
+    }
+}

@@ -1,0 +1,13 @@
+$duco-font-family: 'PingFang SC', "Source Han Sans CN", 'Helvetica Neue', Helvetica, "Roboto", 'Microsoft YaHei', 
+'Hiragino Sans GB', Arial, sans-serif;
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #ebeced;
+  font-family: $duco-font-family;
+}
+
+button, input {
+  font-family: $duco-font-family;
+}

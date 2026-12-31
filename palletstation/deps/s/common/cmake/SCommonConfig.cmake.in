@@ -1,0 +1,11 @@
+# Lib           s::common
+# Version       1.0.0
+# Variable      s::common
+# Intro         siasun common library
+
+@PACKAGE_INIT@
+
+include("${CMAKE_CURRENT_LIST_DIR}/SCommonTargets.cmake")
+check_required_components(
+  "s::common"
+  )

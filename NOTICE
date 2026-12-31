@@ -1,0 +1,29 @@
+PalletStation (PalletStation & PalletStation UI)
+Copyright 2026 DUCO Robots CO., LTD.
+
+This product includes software developed by DUCO Robots CO., LTD..
+
+========================================================================
+Embedded Third-Party Software Notices
+========================================================================
+
+This distribution includes the following third-party open-source
+components in its source tree. Please see THIRD_PARTY_NOTICES.md for
+the complete list of third-party dependencies and their license texts.
+
+1. Pluma - Plug-in Management Framework
+   Location: palletstation/application/pluma/
+   Copyright (C) 2010-2012 Gil Costa (gsaurus@gmail.com)
+   License: zlib/libpng License (Zlib)
+   Notice: Modified from the original version (added `getSubName()` in
+   `PLUMA_PROVIDER_HEADER` in `palletstation/application/pluma/Pluma.hpp`).
+
+2. uce-dirent.h
+   Location: palletstation/application/pluma/uce-dirent.h
+   Copyright (C) 1998-2002 Toni Ronkko
+   License: MIT License
+
+3. fsm (Simple FSM/HFSM class, v1.0.0)
+   Location: palletstation/application/pallect_config_plugin/fsm.hpp
+   Copyright (C) 2011-2015 r-lyeh
+   License: zlib/libpng License (Zlib)

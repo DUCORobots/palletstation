@@ -1,0 +1,24 @@
+{
+    "leftPickWaitPoint": {
+        "description": "",
+        "uuid": "4151fdd5-fcdd-4886-97c6-855999cc7130",
+        "type": "WayPointInfo",
+        "value": {
+            "wayPoint_tcp1_base": [],
+            "wayPoint_tcp1_world": [],
+            "wayPoint_joints1": [],
+            "wayPoint_tcp2_base": [],
+            "wayPoint_tcp2_world": [],
+            "wayPoint_joints2": [],
+            "wayPoint_tcp3_base": [],
+            "wayPoint_tcp3_world": [],
+            "wayPoint_joints3": [],
+            "wayPoint_tcp1_enable": false,
+            "wayPoint_tcp1_lift": false,
+            "wayPoint_tcp2_enable": false,
+            "wayPoint_tcp2_lift": false,
+            "wayPoint_tcp3_enable": false,
+            "wayPoint_tcp3_lift": false
+        }
+    }
+}

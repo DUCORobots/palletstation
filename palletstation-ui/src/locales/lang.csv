@@ -1,0 +1,544 @@
+key,en,zh,ja
+palletStation,,码垛工作站,パレタイズステーション
+action.confirm,Confirm,确定,確定
+action.cancel,Cancel,取消,キャンセル
+action.delete,Delete,删除,削除
+action.edit,Edit,编辑,編集
+action.select,Select,选择,選択
+action.view,View,查看,ビュー
+action.create,Create,新建,新規作成
+action.add,Add,添加,追加
+action.next,Next,下一步,次へ
+action.prev,Prev,上一步,前へ
+action.export,Export,导出,エクスポート
+action.update,Update,更新,更新
+action.undo,Undo,撤销,取り消す
+action.redo,Redo,恢复,復旧
+action.clear,Clear,清空,クリア
+action.modify,Modify,修改,修正
+action.save,Save,保存,保存
+action.copy,Copy,复制,コピー
+action.rename,Rename,重命名,名前変更
+action.saveInLocal,Save local,保存至本地,ローカルに保存
+action.cancelModify,Discard,放弃更改,変更を破棄する
+action.close,close,关闭,閉じる
+action.continue,Continue,继续,続く
+action.refresh,Refresh,刷新,リフレッシュ
+action.upgrade,Upgrade,更新,アップグレード
+action.run,Run,运行,実行
+action.setting,Setting,设置,設置
+action.import,Import,导入,インポート
+action.reset,Reset,重置,リセット
+action.back2Superior,Back,返回上层,戻す
+action.search,Search,搜索,検索
+action.start,Start,启动,開始
+action.stop,Stop,停止,停止
+action.pause,Pause,暂停,一時停止
+action.resume,Resume,继续,再開
+action.exit,Exit,退出,終了
+action.calibrate,Calibrate,标定,キャリブレーション
+action.rebootNow,Reboot,立即重启,すぐ再起動
+action.restore,Restore default,恢复默认参数,デフォルトに戻る
+action.disable,Disable,禁用,無効
+action.enable,Enable,启用,有効
+action.disconnect,Disconnect,断开,接続終了
+action.connect,Connect,连接,接続
+action.open,Open,打开,開く
+action.back,Back,返回,戻る
+action.saveAs,Save as,另存为,名前を付けて保存
+action.download,Download,下载,ダウンロード
+action.viewData,View,查看数据,ビュー
+action.teach,Teach,示教,ティーチ
+action.moveHere,Move Here,移动到此点,ここまで移動
+action.poweroff,PowerOff,关机,パワーオフ
+action.nextPage,Next,下一页,次へ
+action.prevPage,Prev,上一页,戻る
+action.starting,Starting,启动中,起動中
+action.poweroffing,Powering Off,关机中,シャットダウン中
+action.check,Check,检测,チェック
+action.clearStack,Clear Stack,清垛,パレットクリア
+action.leveling,Leveling,按住调平,押し続けて校正
+action.clearBoard,Clear,清空栈板,クリア
+action.overwrite,Overwrite,覆盖,上書き
+action.pressToStart,Press to Start,按住回原点,開始ポイントに戻る
+action.labelRedirection,Change label,标签换向,ラベル向き変更
+action.tcpSetting,TCP Setting,TCP参数设置,TCP設置
+action.partitionAreaSetting,Area Setting,分区面积设定,エリア設置
+action.resetDefault,Reset Default,恢复默认设置,デフォルトに戻る
+action.resetPassword,Reset Password,密码重置,パスワードリセット
+action.saveConfig,Save Config,保存配置,設定を保存
+common.savePath,Save Path,保存路径,パスを保存
+common.softVersion,Version,软件版本,バージョン
+common.versionRequire,Requirement,版本要求,バージョン要件
+common.company,"Siasun Co.,Ltd",中科新松有限公司,"Siasun Co.,Ltd"
+common.copyright,Copyright,版权所有,コピーライト
+common.hint,Tip,提示,提示
+common.warn,Warning,警告,警告
+common.disabled,Disabled,已禁用,無効した
+common.enabled,Enabled,已启用,有効した
+common.repeat,Repeat,重复,繰り返し
+common.joint,Joint,关节,関節
+common.default,Default,默认,デフォルト
+common.active,Active,激活,アクティブ
+common.help,Help,帮助,ヘルプ
+common.axis,axis,轴,軸
+common.all,All,全部,全て
+common.noData,No Data,无数据,データなし
+common.noRet,No return,无,なし
+common.value,value,值,値
+common.invalid,Invalid,无效,無効
+common.name,Name,名称,名称
+common.readOnly,ReadOnly,只读,読み取り専用
+common.day,Day,天,日
+common.undefined,Undefined,未定义,未定義
+common.side,Side,边,辺
+common.length,Length,长,長さ
+common.width,Width,宽,幅
+common.height,Height,高度,高さ
+common.radius,Radius,半径,半径
+common.admin,Admin,Admin,アドミン
+common.auto,Auto,自动,自動
+common.manual,Manual,手动,手動
+common.null,None,无,なし
+common.file,File,文件,ファイル
+common.folder,Folder,文件夹,フォルダ
+common.no,No.,序号,番号
+common.angle,Angle,角度,角度
+common.coordinate,Coordinate,坐标,座標
+common.robot,Robot,机器人,ロボット
+common.mark,Mark,标记,マーク
+common.brief,Brief,缩略,ブリーフ
+common.more,More,更多,さらに
+common.start,Start,开始,開始
+common.end,End,结束,終了
+common.config,Configuration,配置,設定
+common.mass,Mass,质量,質量
+common.standby,Standby,待机,待機
+common.error,Error,故障,エラー
+common.paused,Paused,暂停,一時停止
+common.running,Running,运行中,実行中
+common.attention,Attention,注意,注意
+common.single,Single,单次,シングル
+common.continuous,Continue,连续,連続
+common.errorTitle,Error,报错,エラー
+common.labelDirection,Label Dir. ,标签方向,ラベル向き
+common.left,Left ,左,左
+common.right,Right ,右,右
+common.pallet,Pallet ,托盘,パレット
+common.line,Line,线,ライン
+common.have,Have,有,有
+common.one,One ,1个,一個
+common.two,Two ,2个,二個
+common.three,Three ,3个,三個
+common.custom,Custom ,自定义,カスタム
+common.true,Yes,是,はい
+common.false,No,否,いええ
+message.saveSuccess,Save success,保存成功,保存完了
+message.saveFailed,Save failed,保存失败,保存失敗
+message.resetSuccess,Reset success,重置成功,リセット完了
+message.resetFailed,Reset failed,重置失败,リセット失敗
+message.exportSuccess,Export success,导出成功,エクスポート完了
+message.exportFailed,Export failed,导出失败,エクスポート失敗
+message.setSuccess,Set success,设置成功,設置完了
+message.setFailed,Set failed,设置失败,設置失敗
+message.exportConfigSuccess,Export config success,导出配置成功,設定エクスポート完了
+message.exportConfigFailed,Export config failed,导出配置失败,設定エクスポート失敗
+message.importConfigSuccess,Import config success,导入配置成功,設定インポート完了
+message.importConfigFailed,Import config failed,导入配置失败,設定インポート失敗
+message.resetHint,"Reset will clear all data, Confirm reset?",重置会清空当前配置的所有数据，确定重置？,リセットしたら、設置したパラメーターが削除しますが、リセットしますか？
+message.confirmPoweroff,Confirm poweroff?,确认关机?,シャットダウンしますか？
+message.handleFault,Please handle the fault,请处理故障,故障を対応してください。
+message.ignoreErrorResumeHint,Whether to ignore the error and continue,是否忽略错误并继续,エラーを無視して続行しますか？
+message.confirmResetCountHint,"The historical data will be cleared, Confirm Reset count?",确定重置计数，历史数据将会被清空？,データ履歴を消去します。カウントをリセットしますか？
+message.noLogContent,Log content Empty,没有日志,ログなし
+message.deleteSuccess,Delete success,删除成功,削除完了
+message.deleteFailed,Delete failed,删除失败,削除失敗
+message.createSuccess,Create success,创建成功,作成完了
+message.createFailed,Create failed,创建失败,作成失敗
+message.renameSuccess,Rename success,重命名成功,名前変更完了
+message.renameFailed,Rename failed,重命名失败,名前変更失敗
+message.editSuccess,Edit success,编辑成功,編集完了
+message.editFailed,Edit failed,编辑失败,編集失敗
+message.switchSuccess,Switch success,切换成功,切り替え完了
+message.switchFailed,Switch failed,切换失败,切り替え失敗
+message.copySuccess,Copy success,复制成功,コピー完了
+message.copyFailed,Copy failed,复制失败,コピー失敗
+message.detectPalletFailed,There is unreachable box!,检测到垛型存在不可达，请在“自检测试”查看详细情况,積み方が到達不可、セルフテストで詳細を確認してください。
+message.selectBoxAndGap,Please Checked box and gap before operating,请选择箱子和间距后再操作,箱と隙間を選択してから操作してください。
+message.selectGapMode,Please Checked the button of adjust Gap Step By Step before operating,请选择步进调整间隙后再操作,ステップモードで隙間を調整してから操作してください。
+message.ioSelectHint,"The number of feedback signals cannot be greater than the number of vacuum signals, please select again!",反馈信号个数不可大于真空信号个数，请重新选择！,フィードバック信号数は真空信号数を超えることができません。再選択してください。
+message.resetDefaultHint,"Reset default will clear all data, Confirm reset the default settings?",恢复默认会清空当前配置的所有数据，确定恢复默认设置？,デフォルトにしたら、設置したパラメーターが削除しますが、デフォルトにしますか？
+message.checkBoxParamsFailed,Detected that the length and width parameters of the box do not match the stack type. Please reset the stack type!,检测到箱子的长宽参数和垛型不匹配，请重新设置垛型,箱のパラメーターは積み方と合いません。積み方を再設定してください。
+message.confirmProject,Is the current project used?,是否采用当前配方？,現在プロジェクトを利用しますか？
+message.selectProjectHint,Please select the project that is open,请选择打开的配置,開いているプロジェクトを選択してください。
+message.overlapAttention,"There is an overlap in the position of the box, please delete or adjust to the correct position","存在箱体位置发生重叠,请删除或调整到正确的位置",重ねている箱がありますが、削除或いは位置を調整してください。
+message.withoutAttention,The box is not within the effective area of the pallet. Please delete or adjust it to the correct position,"存在箱体不在栈板有效区域内,请删除或调整到正确的位置",ある箱はパレット範囲以外にありますが、削除或いは位置を調整してください。
+message.noExternalDevice,No external device detected,未检测到外设,外部デバイスが検出されません。
+message.comfirmDiscardChanges,"Detected parameter modification, are you sure to abandon the modification",检测到参数发生修改，确定放弃修改,パラメーター編集しましたが、編集をキャンセルしますか？
+fileExplorer.systemStorage,System,系统存储,システムストレージ
+fileExplorer.externalStorage,External,可移动存储,外部ストレージ
+fileExplorer.name,Name,名称,名称
+fileExplorer.type,Type,类型,タイプ
+fileExplorer.mtime,mtime,修改时间,時間変更
+fileExplorer.size,Size,大小,サイズ
+fileExplorer.inputName,Input Name,输入名称,名称を入力
+fileExplorer.uploadProgressTitle,Upload progress,上传文件进度,アップロード状況
+fileExplorer.createFolder,Create Folder,新建文件夹,フォルダ新規作成
+fileExplorer.uploadFromLocal,Upload,从本地上传,アップロード
+fileExplorer.defaultFolderName,DefaultFolder,新建文件夹,デフォルトフォルダ
+fileExplorer.newName,New name,新名称,新しい名称
+fileExplorer.modifyNameFailed,Modify name failed,修改名称失败,名称変更失敗
+fileExplorer.inputNewNameHint,Please input new name,请输入新名称,名称を入力してください。
+fileExplorer.checkNameInvalid,The name is invalid,名称不合法,無効な名称です。
+fileExplorer.checkNameExisted,The name already existed,名称已存在,この名称は既に使用されています。
+fileExplorer.confirmDeleteFileHint,Confirm delete the file?,确认删除该文件,ファイルを削除しますか？
+fileExplorer.deleteSuccess,Delete success,删除成功,削除完了
+fileExplorer.confirmDeleteFolderHint,Confirm delete the folder? All files in the folder will be deleted,确认删除该文件夹，该文件夹内所有文件及文件夹都将被删除?,フォルダを削除しますか？全てのファイルを削除されます。
+fileExplorer.inputNameHint,Please input name,请输入名称,名称を入力してください。
+fileExplorer.duplicateHint,"The name is existed, please choose another method",存在同名文件，请选择处理方式,同じ名称がありますが、対応方法を選択してください。
+fileExplorer.noUFlashSelectedHint,Please select the USB drive first,请先选择U盘,USBメモリーを選択してください。
+fileExplorer.enterFolder,Enter folder,进入文件夹,フォルダに入る
+password.modifyPassword,Modify password,修改密码,パスワード変更
+password.oldPassword,Old Password,原密码,旧パスワード
+password.newPassword,New Password,新密码,新パスワード
+password.confirmPassword,Confirm Password,确认,確認
+password.checkPasswordNull,The password can not be null,密码不能为空,パスワードは空欄にできません。
+password.checkPasswordInvalid,The password is invalid,密码不合法,無効なパスワードです。
+password.passwordNotMatch,Two password input not match,两次密码输入不匹配,二回入力間違いました。
+password.modifyPasswordSuccess,Modify password success,修改密码成功,パスワード変更完了
+password.modifyPasswordFailed,Modify password failed,修改密码失败,パスワード変更失敗
+password.inputOldPasswordHint,Please input old password,请输入原密码,旧パスワードを入力してください。
+password.inputNewPasswordHint,Please input new password,请输入新密码,新パスワードを入力してください。
+password.inputConfirmPasswordHint,Please input Confirm password,确认新密码,新パスワードを確認してください。
+password.passwordFailed,The old password mismatch,原密码错误,旧パスワード間違いました。
+password.inputPasswordHint,Please verify the password,请验证密码,パスワードを確認してください。
+password.passwordError,The password error,密码错误,パスワード間違いました。
+menu.station,Station,工站,ステーション
+menu.pick,Pick,取料,ピックアップ
+menu.palletType,Pallet Type,垛型,積み方
+menu.stack,Stack,垛板,パレット
+menu.pallet,Pallet,码垛,パレタイズ
+menu.safety,Safety,安全,安全
+menu.advanceSetting,Advance,高级设置,高級設置
+menu.selfTesting,Self-Testing,自检测试,セルフテスト
+menu.systemSetting,System,系统设置,システム設置
+menu.projectManagement,Project,配置管理,プロジェクトマネジメント
+menu.instruction,Instruction,操作说明,操作説明
+menu.configBasic,Basic Config,基本配置,基本設定
+menu.stackConfig,Stack Config,垛型配置,積み方設定
+menu.extendConfig,Extend Config,扩展配置,拡張設定
+menu.backstageParam,Backstage,后台参数,バックグラウンドパラメーター
+pallet.palletCoordOffset,Pallet Coordinate Offset,垛板坐标系偏置,パレット座標系オフセット
+pallet.leftPallet,Left Pallet,左垛,左パレット
+pallet.rightPallet,Right Pallet,右垛,右パレット
+pallet.palletTypes,Pallet Type,垛型种类,積み方タイプ
+pallet.boxDistribution,Box Distribution,箱包分布,箱配布
+pallet.positiveDir,Positive,正面方向,正面方向
+pallet.maxHeight,Max Height,最大垛高,最大高さ
+pallet.typeA,Type A,A垛型,Aタイプ積み方
+pallet.typeB,Type B,B垛型,Bタイプ積み方
+pallet.layers,layers,层数,層数
+pallet.max,Max,最高,最大高さ
+pallet.layer,layer,层,レイヤー
+pallet.auto,Auto,自动,自動
+pallet.custom,Custom,自定义,カスタム
+pallet.boxPerPallet,Boxes per pallet,每垛箱数,パレットあたりの箱数
+pallet.autoResult,Result,生成结果,結果
+pallet.palletHeight,Pallet Height,垛高,高さ
+pallet.chessboardPattern,Chessboard-pattern,棋盘式,チェッカーパターン
+pallet.rotaryPattern,Rotary-pattern,回旋式,回転パターン
+pallet.crosswisePattern,Crosswise-pattern,纵横式,クロスワイズパターン
+pallet.alignmentCenter,Center,居中,中心位置に合わせ
+pallet.alignmentStretch,Stretch,拉伸,伸ばす
+pallet.positiveUniform,Uniform,一致,一致
+pallet.positiveOutward,Outward,向外,外側へ
+pallet.confirmApplyLayout,Confirm apply the layout,确定应用该布局,このレイアウトを利用します。
+pallet.layoutApproachHint,"There is unreachable box in first layer, please set the stack size or margin",第一层生成的箱子存在不可达，请检查栈板大小设置或者设置边距以保证生成的箱子均可达,第一層に届けないところがありますが、パレットのサイズ設置と隙間を確認してください。
+pallet.stackConfig,Stack Config,垛板配置,パレット設定
+pallet.palletType,Pallet Type,垛型,積み方
+pallet.palletTypeConfig,Pallet Type Config,垛型配置,積み方設定
+pallet.palletGenerate,Pallet Generate,垛型生成,積み方生成
+pallet.autoPallet,Auto layout,自动排垛,自動レイアウト
+pallet.currType,Current Type,当前垛型,現在の積み方
+pallet.pallet,Pallet,垛,パレット
+pallet.topMargin,Top,上,上
+pallet.bottomMargin,Bottom,下,下
+pallet.leftMargin,Left,左,左
+pallet.rightMargin,Right,右,右
+pallet.layerConfig,Layer Config,层配置,積み層設定
+pallet.layerTolerance,Tolerance,层间公差,層間公差
+pallet.layerNo,Layer No.,层号,積み層番号
+pallet.palletLayer,Layer,垛层,積み層
+pallet.confirmExitPalletTool,Confirm exit pallet type tool?,确定退出配置工具?,積み方設定ツールを終了しますか？
+pallet.confirmChangePallet,Confirm change the pallet configuration?,确定更改垛型配置?,積み方設定を変更しますか？
+pallet.leftConfig,Left Pallet,左垛配置,左パレット設定
+pallet.rightConfig,Right Pallet,右垛配置,右パレット設定
+pallet.palletEnable,Enabled,是否启用,有効にしますか？
+pallet.log,Log,日志,ログ
+pallet.runMode,Run Mode,运行模式,実行モード
+pallet.boxParamsChangedHint,"The box parameters or positive is changed, please check the pallet type",检测到箱子参数或者方向发生变化，请进入垛型配置工具检查垛型,箱パラメーター或いは箱向きが変わりました。積み方を確認してください。
+pallet.startPoint,Start point,初始位置,開始位置
+pallet.stationSpeed,Station Speed,工站速度,ステーション速度
+pallet.globalSpeed,Global Speed,全局速度,グローバル速度
+pallet.softwareVersion,Software Version,软件版本,ソフトバージョン
+pallet.palletTypeTool,Pallet type tool,垛型配置工具,積み方設定ツール
+pallet.stationConfig,Station Config,整站配置,ステーション設定
+pallet.currentConfig,Current Config,当前配置,現在の設定
+pallet.resetSystemConfig,Reset system config,清空当前配置,設定をクリアします。
+pallet.importConfig,Import config,导入配置,インポート設定
+pallet.exportConfig,Export config,导出配置,エクスポート設定
+pallet.systemPassword,System password,系统密码,システム暗証番号
+pallet.resetPassword,Reset Password,重置密码,パスワードリセット
+pallet.pickWorkstation,Pick Workstation,取料位示教点,ピックアップ位置
+pallet.linePoint,Conveyor line point,输送线点位,コンベヤーラインポイント
+pallet.leftLinePoint,Left conveyor line point,左输送线点位,左コンベヤーラインポイント
+pallet.rightLinePoint,Right conveyor line point,右输送线点位,右コンベヤーラインポイント
+pallet.pickWaitPoint,Pick Wait Point,取料等待点,ピックアップ待機位置
+pallet.pickPoint,Pick Point,取料点,ピックアップポイント
+pallet.leftPickPoint,Left Pick Point,左取料点,左ピックアップポイント
+pallet.rightPickPoint,Right Pick Point,右取料点,右ピックアップポイント
+pallet.pickLiftHeight,Pick Lift Height,取料抬升高度,ピックアップ上昇高さ
+pallet.leftPickLiftHeight,Left Pick Lift Height,左取料抬升高度,左ピックアップ上昇高さ
+pallet.rightPickLiftHeight,Right Pick Lift Height,右取料抬升高度,右ピックアップ上昇高さ
+pallet.suckerConfig,Suction Cups Config,吸盘参数,吸着カップパラメーター
+pallet.maxWaitingTime,Max Waiting Time,最大真空等待时间,最大真空待機時間
+pallet.releaseDelay,Release Delay,真空释放延时,真空解放遅延時間
+pallet.manualOperation,Manual,手动操作,マニュアル操作
+pallet.suckerPartition,Partition Config,吸盘分区使能,吸着カップ設定
+pallet.partition,P.,分区,区分け
+pallet.pick,Pick,取料,ピックアップ
+pallet.release,Release,放料,荷卸し
+pallet.boxConfig,Box config,箱体参数,箱パラメーター
+pallet.tcpXAxis,TCP-X,TCP-X轴方向,TCP-X軸方向
+pallet.tcpYAxis,TCP-Y,TCP-Y轴方向,TCP-Y軸方向
+pallet.tcpZAxis,TCP-Z,TCP-Z轴方向,TCP-Z軸方向
+pallet.positiveDirLabel,Positive(Label),正面(标签方向),正面（ラベル方向）
+pallet.tcpXPositive,TCP-X Positive,TCP-X轴正,TCP-X軸＋方向
+pallet.tcpXNegative,TCP-X Negative,TCP-X轴负,TCP-X軸-方向
+pallet.tcpYPositive,TCP-Y Positive,TCP-Y轴正,TCP-Y軸＋方向
+pallet.tcpYNegative,TCP-Y Negative,TCP-Y轴负,TCP-Y軸-方向
+pallet.suckerDirectionHint,The TCP is orthogonal to the box,吸盘工具坐标系与箱体正交,吸着カップのツール座標系は箱と直交しています。
+pallet.suckerPosHint,The Suction Cups is parallel and attached in the middle of the box,吸盘在箱体正中平行贴合,吸着カップは箱の真ん中に平行貼り合わせます。
+pallet.waypointWorkstation,Waypoint,过渡点示教,遷移ポイントをティーチ
+pallet.enable,Enable,使能,有効
+pallet.waypoint,Waypoint,过渡点,遷移ポイント
+pallet.status,Status,状态信息,ステータス
+pallet.operateGuide,Guide,操作指导,操作ガイド
+pallet.configMode,Config,配置模式,設定モード
+pallet.leftStart,Left Start,左垛开始,左パレット開始
+pallet.rightStart,Right Start,右垛开始,右パレット開始
+pallet.stationRestore,Restore,整站复位,リストア
+pallet.ignoreResume,Resume,忽略并继续,継続
+pallet.liftLinkage,Lift-Linkage,升降联动,昇降連動
+pallet.attitudeLinkage,Pose-Linkage,姿态联动,姿勢連動
+pallet.wpHint1,Please teach the waypoint in the home position of the lift column,请在升降柱归零状态示教过渡点,注意：外部軸をホーム位置にしてから、遷移ポイントをティーチしてください。
+pallet.wpHint2,The waypoint sequence: Pick-Wait point -> Pick-Waypoint1 -> Pick-Waypoint2 -> Pick-Lifting point -> Waypoint1 -> Waypoint2 -> Waypoint3,轨迹运行顺序：取料等待点->取料过渡点->取料抬升点->过渡点,動作順番：ピックアップ待機ポイント-＞ピックアップ遷移ポイント-＞ピックアップ上昇ポイント-＞遷移ポイント
+pallet.wpHint3,Enable: active or not the waypoint; Lift-Linkage: whether the lifting column and the robot move at the same time,使能：是否启用过渡点；升降联动：是否升降柱与机器人同时动作,有効：遷移ポイントを利用しますか？昇降連動：外部軸とロボットは同時に移動しますか？
+pallet.safetySensor,Safety Sensor,安全传感器,安全センサー
+pallet.sensorType,Sensor Type,传感器型号,センサータイプ
+pallet.sensorLidar,Lidar Sensor,激光安全传感器,レザー安全センサー
+pallet.checkAHint,The Pallet A is Empty! Please add box or do not use pallet A in layer config,检查到A垛型为空，请配置A垛型或者在垛层设置中不使用A垛型,Aタイプ積み方が空です。積み方を設定してください。または無効に設置してください。
+pallet.checkBHint,The Pallet B is Empty! Please add box or do not use pallet B in layer config,检查到B垛型为空，请配置B垛型或者在垛层设置中不使用B垛型,Bタイプ積み方が空です。積み方を設定してください。または無効に設置してください。
+pallet.safetyOne,1 Sensor,1个,一個
+pallet.safetyTwo,2 Sensor,2个,二個
+pallet.layerTypeOperation,Pallet LayerType Operation,垛层操作,積み層操作
+pallet.boxesGap,Gap Between Boxes,箱包间隙,箱間の隙間
+pallet.adjustGapConsistently,Adjust Gap Consistently,一致调整间隙,隙間を一括調整します。
+pallet.adjustGapStepByStep,Stepping Gap,步进调整间隙,ステップ量
+pallet.marginConfig,Pallet Margin Config,托盘边距设置,パレットマージン設置
+pallet.startType,Start Type,起始垛型,開始積み方
+pallet.pallet1,Pallet,托盘,パレット
+pallet.confirmResetTypeConfig,Are you sure to reset?,是否确认重置？,リセットしますか？
+pallet.resetTypeConfigAttention,"Click to confirm reset, and any unsaved operations on A and B stacks will be reset to their initial state. Please proceed with caution.",点击确认重置，A、B垛型的未保存操作都会重置至初始状态，请谨慎操作。,"リセットしたら、A,B積み方の未保存パラメーターはクリアになりますが、確認してください。"
+pallet.doubleLineProduct,Double Line,双线产品规格,ダブルライン製品仕様
+pallet.same,Same,相同,同じ
+pallet.different,Different,不同,異なる
+pallet.palletTypeAlign,PalletType Edge Alignment,垛型边缘对齐,積み方エッジアライメント
+pallet.selectPalletType,PalletType Select,垛型选择,積み方選択
+pallet.abAlternately,A、B Alternately,A、B交替,A、B交代
+pallet.wholeAType,Whole A PalletType,整垛A垛型,全体Aタイプ積み方
+pallet.wholeBType,Whole B PalletType,整垛B垛型,全体Bタイプ積み方
+pallet.autoGap,Gap,间隙,隙間
+pallet.sameProject,Same Project,相同方案,同じプロジェクト
+lift.lift,Lift,升降柱,外部軸
+lift.liftConfig,Lift Configuration,升降柱配置,外部軸設定
+lift.liftAutoHeight,Auto Lift Height,自动升降高度,自動昇降
+lift.liftAutoHeightHint,The lift will be lifting when pallet height is higher than the value,箱体码放位置高于该高度自动升降,この高さに超えたら、自動昇降にします。
+lift.connectStatus,Connect Status,连接状态,接続状態
+lift.minHeight,Min Height,最小高度,最小高さ
+lift.maxHeight,Max Height,最大高度,最大高さ
+lift.heightRange,Height Range,行程范围,可動範囲
+lift.height,Height,当前高度,現在高さ
+lift.jog,Jog,手动调整,手動調整
+lift.press2home,Home,按住回零,ホーム
+status.signalStatus,Signal Status,信号状态,信号状態
+status.pickSignal,Pick Signal,取料信号,ピックアップ信号
+status.leftPickSignal,Left Pick Signal,左取料信号,左ピックアップ信号
+status.rightPickSignal,Right Pick Signal,右取料信号,右ピックアップ信号
+status.suckerSignal,Suction Cups Pick,吸盘吸到料信号,吸着カップピックアップ信号
+status.leftStackReady,Left-Stack Ready,左垛板到位信号,左パレット準備完了信号
+status.leftStackFull,Left-Stack Full,左满垛信号,左パレット積む完了信号
+status.leftStackClear,Left-Clear,左清垛信号,左パレットクリア信号
+status.rightStackReady,Right-Stack Ready,右垛板到位信号,右パレット準備完了信号
+status.rightStackFull,Right-Stack Full,右满垛信号,右パレット積む完了信号
+status.rightStackClear,Right-Clear,右清垛信号,右パレットクリア信号
+status.reachabilityCheck,Reachability Check,可达性检测,到達性テスト
+status.abnormalResults,Abnormal Results,异常结果,異常結果
+status.abnormalPallet,Abnormal Pallet,异常托盘,異常パレット
+status.abnormalLayer,Abnormal Layers,异常层,異常積み層
+home.stationType,Station type,工站型号,ステーションタイプ
+home.robotType,Robot type,机器人型号,ロボットタイプ
+home.suckerType,Suction Cups type,吸盘型号,吸着カップタイプ
+home.liftType,Lift type,升降柱型号,外部軸タイプ
+home.safetyType,Safety,安全传感器,安全センサー
+home.factorySetting,Factory Settings,出厂设置,出荷設定
+restore.robotState,Robot state,机器人状态,ロボット状態
+restore.confirmRobotState,Please ensure the robot state is Ready,请确认机器人状态正常,ロボット状態を確認してください。
+restore.robotPoweron,Powering On,机器人上电中,ロボット通電中
+restore.robotRestart,Restart,机器人重上电,再通電
+restore.robotEnabled,Enabled,已使能,有効した
+restore.robotNotEnabled,Not Enabled,未使能,無効
+restore.robotNotPower,Power off,未上电,未通電
+restore.eStopPressed,eStop,急停按下,緊急停止
+restore.suckerState,Suction Cups State,吸盘状态,吸着カップ状態
+restore.release,Release,释放吸盘,吸着カップ解放
+restore.confirmSucker,Please ensure the box in suction cups is Released,请确保吸盘末端箱体已释放,箱は吸着カップから解放したことを確認してください。
+restore.robotPose,Robot pose,机器人姿态,ロボット姿勢
+restore.moveRobotTo,Move robot to ,示教机器人至,ロボットは
+restore.attentionAvoidObstacles,pay attention to avoid obstacles,注意避开障碍物,障害物を避けて。
+restore.pressHomeButton,and press Home button,然后点击按住回零,ホームボダンを押して。
+restore.hitEmStop,Hit the eStop in case of emergency,紧急情况请按急停,異常時に緊急停止ボダンを押してください。
+restore.liftState,Lift state,升降柱位置,外部軸位置
+restore.liftHint,Move Lift to Home position,示教升降轴恢复至零位,外部軸はホーム位置にしてください。
+restore.currentHeight,Height:,当前高度：,現在高さ：
+restore.checkLeftPallet,Check Left-Pallet,检查左垛状态,左パレット状態を確認してください。
+restore.curentLayer,Current Layer,当前层,現在積み層
+restore.currentBox,Current Box,当前箱,現在箱
+restore.checkPalletState,Check whether the current actual pallet and number of layers match the illustration,检查当前实际垛型与层数与左侧图示是否相符,現在の積み方と層数はレイアウトと一致するかどうか確認してください。
+restore.ifMatch,"If match, Click ",如相符，点击 ,一致したら、クリックしてください。
+restore.ifNotMatch,"If NOT match, Perform any of the following reset methods:",如不相符，执行以下任一复位方式:,一致しなかったら、次のリセット方法を1つ選んでください。
+restore.restoreMethod1,"Method 1: Handle the box manually to keep them matching with the illustration, Click ",方法1：手动搬运箱体保持一致后，点击,方法１：マニュアルで箱はレイアウトと一致するまで移動してから、クリックします。
+restore.restoreMethod2,Method 2: Clear all boxes on the stack and Click ,方法2：清空垛板箱体后点击,方法２：箱は全部クリアしてから、クリックします。
+restore.checkRightPallet,Check Right-Pallet,检查右垛状态,右パレット状態を確認してください。
+restore.manualClear,Clear,手动清垛,クリア
+restore.continueRun,Continue,继续运行,再開
+restore.andClick,And click,并点击,クリック
+restore.inPosition,Home,到位,到達
+restore.notInPosition,Not Home,未到位,未到達
+restore.open,Open,开启,開始
+restore.close,Closed,关闭,閉じる
+restore.home,Home,按住回零,ホーム
+restore.homePosition,Home Position,初始位置,ホーム位置
+restore.nearby,,附近,付近まで移動
+restore.restoreStationState,Restore station state,恢复工作站状态,ステーション状態をリストア
+restore.leftPalletState,Left Pallet State,左栈板状态,左パレット状態
+restore.rightPalletState,Right Pallet State,右栈板状态,右パレット状態
+restore.robotRestartFailed,"The Robot restart failed, Please switch robot page to perform",机器人重上电失败，请切换到机器人页面操作,ロボット電源オンを失敗しました。ロボット操作画面に切り替えてください。
+restore.confirmStackIsEmpty,"Please confirm the stack is empty, no personnel in the work area, and are about to continue palletizing",请确认垛板已经清空，人员已撤离工作区域，即将继续码垛,パレット状態と作業範囲を確認してください。まもなく作業開始をします。
+restore.stackNotInPosition,"The stack is not ready, Cannot Clear pallet!",检测到垛板未到位，无法清垛！,パレット位置が間違いました。パレットクリアできません。
+restore.clearStackSuccess,Clear pallet success,清垛成功,パレットクリアしました。
+restore.clearStackFailed,"Clear pallet failed, Please click Clear button again",清垛失败，请再次点击清垛按钮,パレットクリア失敗になりました。もう一回クリアしてください。
+restore.restoreFailed,Restore failed,复位失败,リストア失敗
+restore.completeInitSteps,Please complete the initialization steps,请执行完上述初始化步骤,イニシャライズをしてください。
+run.confirmResetCount,Confirm reset count?,确定重置计数？,カウントをリセットしますか？
+run.fullStack,Full,等待清垛,パレットクリア待ち
+run.ready,Ready,等待开始,開始待ち
+run.palletizing,Palletizing,码垛中,パレタイズ中
+run.standby,Standby,待机,待機
+run.enabledState,Enabled,启用状态,有効
+run.runningState,Running Status,运行状态,実行状態
+run.averageBeat,Average Beat,平均节拍,平均タクトタイム
+run.totalBox,Total box,累计箱数,総箱数
+run.totalPallet,Total pallet,累计垛数,総パレット数
+run.averageTime,Average time,平均耗时,平均時間
+run.resetCount,Reset Count,重置计数,カウント
+run.beatUnit,s/pcs,秒/箱,秒／箱
+run.timeUnit,s/pallet,秒/垛,秒／パレット
+run.averageBox,Beat-pcs,平均速度-箱,平均速度-箱
+run.averagePallet,Beat-pallet,平均速度-垛,平均速度-パレット
+run.boxHourUnit,pcs/hour,箱/小时,箱／ｈ
+run.palletHourUnit,pallet/hour,垛/小时,パレット／ｈ
+run.stationDashboard,Dashboard,整站概览,ダッシュボード
+run.currentSettings,Current,当前配置,現在の設定
+run.robotMode,Robot Mode,机器人模式,ロボットモード
+run.errorLog,Error Log,错误日志,エラーログ
+teach.joint,Joint,关节,関節
+teach.cartesian,Cartesian,末端,先端
+teach.jogSpeed,Jog Speed,示教速度,ティーチ速度
+teach.robotJog,Robot Jog,机器人示教模式,ロボットティーチモード
+teach.record,Record,记住当前点,ジョイントを記録
+project.inputProjectName,Please input project name,输入配置名称,名称を入力してください。
+project.checkNameNull,The name can not be null,名称不能为空,名称は空欄不可です。
+project.checkNameInvalid,The name is invalid,名称不合法,無効な名称です。
+project.checkNameExisted,The name is existed,名称已存在,この名称は既に使用されています。
+project.createProject,Create Project,新建配置,設定新規作成
+project.importProject,Import Project,导入配置,設定インポート
+project.currentProject,Current,当前配置,現在の設定
+project.searchHint,Please input the keyword of name or description,输入名称或者关键词搜索,名称またはキーワードで検索してください。
+project.switchProject,Switch,切换至该配置,この設定に切り替え
+project.editDescription,Edit Description,修改描述,説明編集
+project.editDescriptionHint,Please input description,输入描述,説明入力
+project.rename,Rename,重命名,名前変更
+project.export,Export,导出,エクスポート
+project.delete,Delete,删除,削除
+project.deleteProjectHint,Confirm delete the project?,确认删除该配置？,この設定を削除しますか？
+project.switchProjectHint,Confirm switch the project?,确认切换到该配置？,この設定に切り替えますか？
+project.switchInstant,Switch,立即切换,すぐ切り替え
+project.switchLater,Not Switch,暂不切换,後ほど切り替え
+project.createSuccess,"Create success, Whether switch the project soon",新建成功，是否立即切换到新建的配置,新規作成完了、切り替えますか？
+project.importDuplicateHint,"The name is existed, please input new name",导入的配置存在同名，请输入配置名称,同じ名称がありますが、名前変更してください。
+project.currProjectNoAction,Can not do it,当前工程不能做此操作,このプロジェクトで、この操作ができません。
+project.currProjectSwitch,This is current project,已在当前工程,現在プロジェクトです。
+project.copyProject,Copy,复制配置,設定コピー
+project.selectProject,Select,选择配置,設定選択
+station.stationConfig,Station Config,工站配置,ステーション設定
+station.liftType,Lift type,立柱型号,外部軸タイプ
+station.palletCheck,Pallet check,清垛检测,パレットクリアチェック
+station.safetyLaser,Safety laser,安全激光,安全レザー
+station.rzOffset,RZ offset,末端RZ修正,先端RZ修正
+station.speedOpt,Speed Opt.,速度优化,速度最適化
+station.doubleLinePallet,Double line pallet,双线码垛,ダブルラインパレタイズ
+station.stackAlternate,Stack alternate,层间垛型交替,積み層間に積み方変更
+station.configPrompt,Config prompt,运行配置确认提示,実行設定提示
+station.gripperType,Gripper type,吸盘抓手型号,吸着カップタイプ
+station.tcpSetting,TCP Setting,TCP参数设置,TCPパラメーター設定
+station.signalNum,Signal number,信号数,信号数
+station.autoPartition,Auto partition,吸盘自动分区计算,吸着カップ自動区分け計算
+station.fixedColumn,Fixed column,固定柱,固定軸
+station.liftingColumn,Lifting column,升降柱,昇降軸
+station.vacuumGripper,Vacuum gripper,真空输出抓手,バキューム吸着カップ
+station.checkNameNull,The name can not be null,名称不能为空,名称は空欄不可です。
+station.checkNameInvalid,The name is invalid,名称不合法,無効な名称です。
+station.checkNameExisted,The name is existed,名称已存在,この名称は既に使用されています。
+station.switchStationHint,Confirm switch the station Config?,确认切换到该工站配置？,このステーション設定に切り替えますか？
+station.inputStationName,Please input a station name,输入工站配置名称,ステーション設定名を入力してください。
+station.inputNewStationName,Please input a new station name,输入新工站配置名称,新しいステーション設定名を入力してください。
+station.deleteStationHint,Confirm delete the station Config?,确认删除该工站配置？,このステーション設定を削除しますか？
+station.gravityOffset,Gravity Offset,重心偏移,重心オフセット
+station.gripperWeight,Gripper Weight,抓手重量,吸着カップ重量
+station.centroid,Centroid,质心,重心
+station.selectVacuumIO,Select Vacuum IO,真空IO选择,バキュームIOを選択
+station.vacuum,Vacuum,真空,バキューム
+station.feedback,Feedback,反馈,フィードバック
+station.areaSetting,Partition Area Setting,分区面积设定,区分け面積設定
+station.xRange,X Range,TCP轴X范围,TCP軸X範囲
+station.yRange,Y Range,TCP轴Y范围,TCP軸Y範囲
+station.inputNewProjectName,Please input new project name,,新しいプロジェクト名を入力してください。
+instruction.instructionTitle,Read this instruction and enter the basic configuration page to operate,阅读此说明然后进入基本配置页面操作,説明を読んでから、基本設定ページで操作してください。
+instruction.stepTitle1,Setting Boxes,设置纸箱,箱設置
+instruction.stepDetail1,"Including length, width, height, and weight: If there is a requirement for the orientation of the label when placing the pallet, this function needs to be turned on. Click on the label reversal to adjust the orientation indication of the label in the system, keeping it consistent with the actual incoming material orientation",包含长、宽、高、重量：如果摆放托盘有标签朝向的要求，需要打开此功能，点击标签换向调整系统内标签的朝向指示，保持与实际来料朝向一致,長さ、幅、高さ、重量を含めて：ラベル向きが設置する必要があったら、この性能をオープンしてください。ラベル向き調整をクリックして、実際に合わせて調整します。
+instruction.stepTitle2,Pick Workstation,示教取料点,ピックアップポイントをティーチング
+instruction.stepDetail2,"Click the teaching button, move the robot according to the directional keys, and press the suction cup flat onto the luggage. In the natural state of the suction cup, maintain slight compression",点击示教按钮，根据方向键移动机器人，把吸盘平直的贴合到箱包上，在吸盘自然状态，保持略微压缩,ティーチボダンを押して、ロボットを移動し、吸着カップは箱に水平貼り合わせて、若干圧縮してください。
+instruction.stepTitle3,Setting Pallet,设定托盘,パレット設置
+instruction.stepDetail3,"Set pallet parameters, the pallet enable switch can determine whether this side pallet is enabled. The model selection box can select a predetermined size pallet. If there is no pallet specification that meets the requirements, it can be customized. Enter the size in the X and Y parameter boxes",设定托盘参数，托盘使能开关可决定此侧托盘是否启用，型号选择框可选择预定尺寸托盘，如无满足要求的托盘规格，可选自定义，在X边和Y边参数框内输入尺寸,パレットパラメーターを設置し、パレット有効ボダンで使うパレットを有効にして、パレットタイプの選択とカスタマイズもできます。
+instruction.stepTitle4,Layout Stack Type,排布垛型,積み方レイアウト
+instruction.stepDetail4,"Arrange stacking type: On the stacking type arrangement page, click on automatic stacking, set the stacking height or number of layers according to actual needs, and proceed to the next step until the stacking type is completed. Then click on the stacking type parameter setting box, select A or B stacking type, check the layout, and finally exit to run the workstation to complete the stacking","排布垛型：垛型排布页面，点击自动排垛，垛高或层数根据实际需要设置，其他下一步操作，直到垛型完成,然后点击垛型参数设置框，选择A或B垛型，检查排布情况，最后退出，即可运行工作站完成码垛",積み方設置画面で高さと層数を設置し、積み方を自動生成をしてから、積み方パラメーター設置欄でＡあるいはＢを選択し、問題がなかったら、パレタイズを実行していいです。
+instruction.scanTitle,Scan the code to view the complete instruction manual,扫码查看完整说明书,QRコードをスキャンして、説明書を出します。
+instruction.isFormulaRight,Confirm formula selection Correctness,确认配方选择是否正确,正しいレシピを選択しましたか？
+instruction.confirmSpeedPercent,Confirm speed percentage,确认速度百分比,速度パーセンテージを確認する
+instruction.bootProcess,Click the start button to initiate the boot process,点击开始按钮，启动运行引导流程,開始ボダンを押して、起動流れが始まる
+instruction.isFormulaError,If there is no formula that meets the requirements,如无符合配方,使えるレシピがなかったら
+instruction.startSetting,Enter configuration mode,进入配置模式,設定モードに入る
+instruction.createFormula,Complete formula creation,完成配方创建,レシピを作成する
+instruction.chooseFormula,Return and select the formula,返回并选择配方,戻てから作成したレシピを選択
+project.inputNewProjectName,,输入新配置名称,新しい設定名称を入力してください。
